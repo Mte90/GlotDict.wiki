@@ -8,10 +8,10 @@ This post stems from a GlotDict issue (https://github.com/Mte90/GlotDict/issues/
 
 The GlotPress system along with the GlotDict extension both handle multiple translations on terms elegantly when they're entered as separate entries by separating them in the tooltip and warning.
 
-![GlotPress tooltip](https://i.imgur.com/2jP2dUk.png)
+![GlotPress tooltip](https://i.imgur.com/2jP2dUk.png)  
 GlotPress Tooltip
 
-![GlotDict Warning](https://i.imgur.com/6leiHMR.png)
+![GlotDict Warning](https://i.imgur.com/6leiHMR.png)  
 GlotDict Warning
 
 As the convention for multiple translations is to enter individual glossary translations we decided to review the existing Glossaries to see if others were following the convention of multiple translations within a single glossary entry separated by a slash or comma and found several with this currently in place. We've provided the full list below and decided to make this post to prompt the glossary editors on those locales to correct their entries making each version of the translation a unique entry.
