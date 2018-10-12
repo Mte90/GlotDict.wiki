@@ -1,3 +1,6 @@
+Note: This is currently being held back by a duplicate blocking issue in GlotPress which doesn't allow multiple of the same part_of_speech (noun). This will come in GP 3.0 but we'll try and have Meta address earlier to expedite this.
+More Details - https://github.com/GlotPress/GlotPress-WP/issues/946
+
 This is a draft post for Make/Polyglots to inform Glossary editors that Glossary Entries should always be 1-to-1 as required by GlotPress.
 
 ***
