@@ -1,7 +1,6 @@
 # Info
 GlotDict is packaged in a different way for Firefox then Chrome. The APIs of Firefox is more powerful and include more possibilities like the reason why they are packaged in a different way.
-The [script](https://github.com/Mte90/GlotDict/blob/master/pack-ext.py) package automatically for both.  
-Firefox version include a block for the social button on the footer of translate.wordpress.org to speed up the load and remove the tracking.
+The [script](https://github.com/Mte90/GlotDict/blob/master/pack-ext.py) package automatically for both.
 
 # Browsers
 Both the browser load the extension on development in a temporary way so every settings will be removed on restarting of the browser.  
