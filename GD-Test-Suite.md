@@ -68,6 +68,7 @@ A set of tests to run on a GlotDict version before any release.
 | Remove extension and Local Storage data and then install a fresh copy (packed or unpacked) | See Welcome to GlotDict X.X page |
 | Change version in manifest.json, save and hit Reload (unpacked) | See What&#39;s new in GlotDict X.X page |
 | Change the version **again** in manifest.json, update changelog.md, save and hit Reload (unpacked) | See if what&#39;s new content has changed accordingly |
+| Clear Local Storage, delete changelog.md and hit Reload (or remove extension and install again - same results) (unpacked) | All is working properly, no tab pops up, *What's new in GlotDict?* tab only has a link. |
 
 ### Set 4 - Page types
 Use [translate.wp.tests](https://github.com/vlad-timotei/translate.wp.tests) extension to open these not logged in, logged in as PTE/GTE and as a contributor and then check the error log.
