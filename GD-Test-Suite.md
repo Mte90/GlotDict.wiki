@@ -39,9 +39,13 @@ A set of tests to run on a GlotDict version before any release.
 | 15 | View [this page](https://translate.wordpress.org/projects/wp-plugins/updraftplus/stable/ro/default/?filters%5Btranslated%5D=yes&filters%5Bstatus%5D=current) where you are PTE. | Action buttons on the right side. | [View code](https://github.com/Mte90/GlotDict/blob/master/js/glotdict-column.js). |
 | 16 | Open any [string editor](https://translate.wordpress.org/projects/wp-plugins/updraftplus/stable/ro/default/?filters%5Btranslated%5D=yes&filters%5Bstatus%5D=current). | In the meta panel there is a word and characters counter. | [View code](https://github.com/Mte90/GlotDict/blob/master/js/glotdict-meta.js). <br> Fires on: change, keyup, paste, focus. |
 | 17 | On a project page, save, reject, fuzzy some strings. | In the header you'll see notices with counts for these actions. | [View code](https://github.com/Mte90/GlotDict/blob/master/js/glotdict-notices.js). <br> Fires on: Approve, Reject, Fuzzy, Submit, Select  |
-| 18 | On any editor, click on View Consistency suggestions | See suggestions in the editor. | [View code](https://github.com/Mte90/GlotDict/blob/bc2cf68df6d8c97560258d2f6f17cca03f8b39fb/js/glotdict-consistency.js#L97). <br> Fires on: click, Alt+C |
+| 18 | Open any editor. | See suggestions in the editor. | [View code](https://github.com/Mte90/GlotDict/blob/6db19619b2b2fd011ddcf3eb3feac5fdc8a41de5/js/glotdict-consistency.js#L99). <br> Fires on: editor opening, Alt+C |
 | 19 | On any editor, open or copy QuickLinks. | Opens or copy links. | [View code](https://github.com/Mte90/GlotDict/blob/bc2cf68df6d8c97560258d2f6f17cca03f8b39fb/js/glotdict-consistency.js#L8). |
 | 20 | On any translations page, pin header to top. | Sticky header. | [View code](https://github.com/Mte90/GlotDict/blob/bd6b3c53ac54cf5fe39f3aba4b4a2a3d21546e4f/js/glotdict.js#L151). |
+| 21 | On any translation table, click on Filter | See a Anonymous author checkbox. | [View code](https://github.com/Mte90/GlotDict/blob/6db19619b2b2fd011ddcf3eb3feac5fdc8a41de5/js/glotdict-functions.js#L571). |
+| 22 | On any string | Dates are localized | [View code](https://github.com/Mte90/GlotDict/blob/6db19619b2b2fd011ddcf3eb3feac5fdc8a41de5/js/glotdict-meta.js#L113). |
+| 23 | On any [string with non-translatable items](https://translate.wordpress.org/projects/wp/dev/ro/default/?filters%5Bterm%5D=%25&filters%5Bterm_scope%5D=scope_any&filters%5Bstatus%5D=current_or_waiting_or_fuzzy_or_untranslated&filters%5Buser_login%5D=&filter=Apply+Filters&sort%5Bby%5D=translation_date_added&sort%5Bhow%5D=desc) | Non-translatable items are clickable, and they grey out when inserted. Also you can insert all. | [View code](https://github.com/Mte90/GlotDict/blob/6db19619b2b2fd011ddcf3eb3feac5fdc8a41de5/js/glotdict-consistency.js#L274). |
+
 
 ### Set 3- Hotkeys
 
@@ -56,7 +60,7 @@ A set of tests to run on a GlotDict version before any release.
 | 7 | Dismiss all validation warnings | Ctrl+Shift+D |
 | 8 | Force suggest or Force save translation | Ctrl+Shift+Enter |
 | 9 | Fuzzy | Ctrl+Shift+F |
-| 10 | Load consistency suggestions | Alt+C |
+| 10 | Load all consistency suggestions | Alt+C |
 | 11 | Open next string editor | Page Down |
 | 12 | Open previous string editor | Page Up |
 | 13 | Reject | Ctrl+Shift+R |
